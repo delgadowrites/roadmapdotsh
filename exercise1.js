@@ -8,9 +8,9 @@ function formatName(firstName, lastName) {
 
 function getGreeting(timeOfDay) {
   if (timeOfDay === "morning") {
-    return "Good morning"
+    return "Good morning";
   } else if (timeOfDay === "afternoon") {
-    return "Good afternoon"
+    return "Good afternoon";
   } else if (timeOfDay === "evening") {
     return "Good evening";
   }
@@ -21,3 +21,7 @@ function getGreeting(timeOfDay) {
 function createGreeting(firstName, lastName, timeOfDay) {
   return getGreeting(timeOfDay) + ", " + formatName(firstName, lastName);
 }
+
+console.log(createGreeting('Ava', 'Stone', 'morning'));
+console.log(createGreeting('Noah', 'Kim', 'evening'));
+console.log(createGreeting('Mina', 'Patel', 'afternoon'));
